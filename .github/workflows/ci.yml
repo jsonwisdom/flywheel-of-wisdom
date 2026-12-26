@@ -107,3 +107,7 @@ jobs:
           path: |
             receipts/
             talley_synthetic.json
+
+      - name: ComputerWizard R1 regression (MOCK ONLY)
+        working-directory: services/x402-v2/computerwizard-r1
+        run: node --experimental-sqlite --test acceptance.test.mjs adversarial.test.mjs

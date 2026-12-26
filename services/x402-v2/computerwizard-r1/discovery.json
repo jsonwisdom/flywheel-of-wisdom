@@ -1,0 +1,45 @@
+{
+  "x402Version": 2,
+  "listingStatus": "NOT_LISTED",
+  "mode": "testnet_only",
+  "resource": {
+    "name": "COMPUTERWIZARD_001",
+    "description": "Deterministic RFC 8785 JCS canonicalization with unsigned SHA-256 and SHA3-256 digests",
+    "mimeType": "application/json",
+    "price": {
+      "network": "eip155:84532",
+      "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+      "amount": "10000",
+      "displayUsd": "$0.01 (testnet USDC; non-commercial)"
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "canonical",
+        "sha256",
+        "sha3_256",
+        "signed",
+        "authorityCreated"
+      ],
+      "properties": {
+        "canonical": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "sha3_256": {
+          "type": "string"
+        },
+        "signed": {
+          "type": "boolean",
+          "const": false
+        },
+        "authorityCreated": {
+          "type": "boolean",
+          "const": false
+        }
+      }
+    }
+  }
+}
