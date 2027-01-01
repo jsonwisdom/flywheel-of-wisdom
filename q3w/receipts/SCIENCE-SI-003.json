@@ -1,0 +1,138 @@
+{
+  "experiment": "SCIENCE-SI-003",
+  "result": {
+    "start": "2027-01-01T05:18:45.774Z",
+    "end": "2027-01-01T05:18:45.774Z",
+    "elapsed_ms": 0,
+    "custody": [
+      {
+        "path": "q3w/science-si-002-source-harness.js",
+        "commit": "68d15c93717ccda854474ec9f40a2e9927c610aa",
+        "blob": "a3f80209ea5581dd89d8c88a6c2a26ce54f1c76c",
+        "bytes": 28573,
+        "sha256": "03d9cfa99aa44be2d47f622619fd6fd983063b79208dc0c7a13454ad73d30902"
+      },
+      {
+        "path": "q3w/receipts/SCIENCE-SI-002.json",
+        "commit": "9eb42eacff57c12fe40bafec960e3f556cd5d7b7",
+        "blob": "fd9a6e43a761a514559109a4c673ea24ee87c01e",
+        "bytes": 2638,
+        "sha256": "857aa87137e170d12e26c6122b03359f11f1243cb6ddc6d68519b480c10c02e7"
+      },
+      {
+        "path": "q3w/receipts/F50-M002-001.json",
+        "commit": "d511fd6c3bd878a401b265f33bf3847d2637956c",
+        "blob": "8c2e30490e880928eda6de9985c0e43e3e1073b8",
+        "bytes": 24669,
+        "sha256": "6d71ce9c0d08918546253aa107db50521c3596d1986df6ff2546e2daf92a2fe9"
+      }
+    ],
+    "positive": {
+      "hash": true,
+      "bytes": true,
+      "receipt": true,
+      "schema": true,
+      "claims": true,
+      "counts": true,
+      "engine": true,
+      "production": true,
+      "authority": true,
+      "simulation": true
+    },
+    "tests": [
+      {
+        "name": "receipt",
+        "gate": "receipt",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "schema",
+        "gate": "schema",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "missing claim",
+        "gate": "claims",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "extra claim",
+        "gate": "claims",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "count",
+        "gate": "counts",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "null count",
+        "gate": "counts",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "engine",
+        "gate": "engine",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "production",
+        "gate": "production",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "authority value",
+        "gate": "authority",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "authority type",
+        "gate": "authority",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "simulation",
+        "gate": "simulation",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "wrong hash",
+        "gate": "hash",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "wrong bytes",
+        "gate": "bytes",
+        "pass": true,
+        "disposition": "HOLD"
+      },
+      {
+        "name": "malformed JSON",
+        "gate": "parse",
+        "pass": true,
+        "disposition": "HOLD"
+      }
+    ],
+    "duplicate_keys": "UNTESTED",
+    "deadline_enforcement": "UNTESTED"
+  },
+  "harness": {
+    "commit_sha": "5b769447cd815f2303276df23d8042dc8f604961"
+  },
+  "public_http": "PENDING_INDEPENDENT_ROUTE",
+  "production": "HOLD",
+  "authority": false,
+  "execution_engine": "OFF"
+}
