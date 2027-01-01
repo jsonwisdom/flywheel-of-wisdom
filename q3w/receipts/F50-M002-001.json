@@ -1,0 +1,843 @@
+{
+  "schema": "jsonwisdom.honest-json",
+  "schema_version": "1.0.0",
+  "receipt_id": "F50-M002-001",
+  "as_of_utc": "2027-01-01T05:15:13.054Z",
+  "supersedes": null,
+  "source": {
+    "commit": "040766bed59db117415446397809a52da1b02c99",
+    "git_blob_sha": "92d3beda20197aa0d12667a2d350a68938efef27"
+  },
+  "claims": {
+    "candidates": {
+      "value": 50,
+      "evidence": "SOURCE_READBACK"
+    },
+    "recovered": {
+      "value": 50,
+      "evidence": "SOURCE_READBACK"
+    },
+    "complete_names": {
+      "value": 15,
+      "evidence": "LOCAL_COUNT"
+    },
+    "truncated_names": {
+      "value": 35,
+      "evidence": "LOCAL_COUNT"
+    },
+    "qualified": {
+      "value": 0,
+      "evidence": "INITIAL_ROSTER"
+    }
+  },
+  "records": [
+    {
+      "id": 1,
+      "department": "PLAN",
+      "source": "github/spec-kit",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-001",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 2,
+      "department": "PLAN",
+      "source": "agentsmd/agent…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-002",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 3,
+      "department": "PLAN",
+      "source": "bmad-code-org/…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-003",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 4,
+      "department": "PLAN",
+      "source": "eyaltoledano/c…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-004",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 5,
+      "department": "PLAN",
+      "source": "gastownhall/be…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-005",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 6,
+      "department": "WORKERS",
+      "source": "openai/codex",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-006",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 7,
+      "department": "WORKERS",
+      "source": "OpenHands/Open…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-007",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 8,
+      "department": "WORKERS",
+      "source": "Aider-AI/aider",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-008",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 9,
+      "department": "WORKERS",
+      "source": "openai/openai-…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-009",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 10,
+      "department": "WORKERS",
+      "source": "wshobson/agents",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-010",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 11,
+      "department": "ASSEMBLY LINE",
+      "source": "tmux/tmux",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-011",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 12,
+      "department": "ASSEMBLY LINE",
+      "source": "max-sixty/work…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-012",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 13,
+      "department": "ASSEMBLY LINE",
+      "source": "BloopAI/vibe-k…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-013",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 14,
+      "department": "ASSEMBLY LINE",
+      "source": "openai/symphony",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-014",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 15,
+      "department": "ASSEMBLY LINE",
+      "source": "karpathy/autor…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-015",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 16,
+      "department": "MEMORY",
+      "source": "upstash/contex…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-016",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 17,
+      "department": "MEMORY",
+      "source": "oraios/serena",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-017",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 18,
+      "department": "MEMORY",
+      "source": "yamadashy/repo…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-018",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 19,
+      "department": "MEMORY",
+      "source": "mem0ai/mem0",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-019",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 20,
+      "department": "MEMORY",
+      "source": "tobi/qmd",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-020",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 21,
+      "department": "TOOLS",
+      "source": "modelcontextpr…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-021",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 22,
+      "department": "TOOLS",
+      "source": "github/github-…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-022",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 23,
+      "department": "TOOLS",
+      "source": "idosal/git-mcp",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-023",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 24,
+      "department": "TOOLS",
+      "source": "punkpeye/aweso…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-024",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 25,
+      "department": "TOOLS",
+      "source": "obra/superpowe…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-025",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 26,
+      "department": "RESEARCH",
+      "source": "firecrawl/fire…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-026",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 27,
+      "department": "RESEARCH",
+      "source": "unclecode/craw…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-027",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 28,
+      "department": "RESEARCH",
+      "source": "browser-use/br…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-028",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 29,
+      "department": "RESEARCH",
+      "source": "microsoft/mark…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-029",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 30,
+      "department": "RESEARCH",
+      "source": "ChromeDevTools…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-030",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 31,
+      "department": "DESIGN",
+      "source": "shadcn-ui/ui",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-031",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 32,
+      "department": "DESIGN",
+      "source": "tailwindlabs/t…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-032",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 33,
+      "department": "DESIGN",
+      "source": "excalidraw/exc…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-033",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 34,
+      "department": "DESIGN",
+      "source": "lucide-icons/l…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-034",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 35,
+      "department": "DESIGN",
+      "source": "zanwei/design-…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-035",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 36,
+      "department": "QUALITY CONTROL",
+      "source": "microsoft/play…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-036",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 37,
+      "department": "QUALITY CONTROL",
+      "source": "vitest-dev/vit…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-037",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 38,
+      "department": "QUALITY CONTROL",
+      "source": "qodo-ai/pr-age…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-038",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 39,
+      "department": "QUALITY CONTROL",
+      "source": "astral-sh/ruff",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-039",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 40,
+      "department": "QUALITY CONTROL",
+      "source": "karpathy/llm-c…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-040",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 41,
+      "department": "SECURITY",
+      "source": "semgrep/semgrep",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-041",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 42,
+      "department": "SECURITY",
+      "source": "gitleaks/gitle…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-042",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 43,
+      "department": "SECURITY",
+      "source": "promptfoo/prom…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-043",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 44,
+      "department": "SECURITY",
+      "source": "e2b-dev/E2B",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-044",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 45,
+      "department": "SECURITY",
+      "source": "openai/openai-…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-045",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 46,
+      "department": "SHIPPING",
+      "source": "cli/cli",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-046",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Upstream evidence not yet verified"
+    },
+    {
+      "id": 47,
+      "department": "SHIPPING",
+      "source": "openai/codex-a…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-047",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 48,
+      "department": "SHIPPING",
+      "source": "coollabsio/coo…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-048",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 49,
+      "department": "SHIPPING",
+      "source": "supabase/supab…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-049",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    },
+    {
+      "id": 50,
+      "department": "SHIPPING",
+      "source": "langfuse/langf…",
+      "status": "UNVERIFIED",
+      "candidate_id": "F50-050",
+      "decision": "HOLD",
+      "upstream_url": null,
+      "pinned_commit": null,
+      "license_evidence": null,
+      "interfaces": null,
+      "proposed_tests": [
+        "Read-only upstream identity, commit and license verification"
+      ],
+      "unresolved": "Truncated original identity; confirmation required"
+    }
+  ],
+  "verification": {
+    "wolfram": "UNAVAILABLE",
+    "html_json_parity": "UNTESTED"
+  },
+  "execution_engine": "OFF",
+  "production": "HOLD",
+  "authority": false,
+  "simulation": false
+}
