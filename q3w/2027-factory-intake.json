@@ -1,0 +1,326 @@
+{
+  "name": "Q3W SOFTWARE FACTORY",
+  "edition": "2027",
+  "trust_stack": [
+    "Trustworthy HTML",
+    "Functional honest JSON",
+    "Purposeful JavaScript",
+    "Zero Trust infrastructure"
+  ],
+  "principle": "Human first. Machine second. Evidence always.",
+  "compute_target_seconds": 69,
+  "model_label_requested": "Astra 6.3 (availability unverified)",
+  "integrations": [
+    "JMATH",
+    "Wolfram",
+    "Cloudflare",
+    "GitHub",
+    "ALMS",
+    "Sales",
+    "Market machines"
+  ],
+  "status": "INTAKE_ONLY",
+  "repositories": [
+    {
+      "id": 1,
+      "department": "PLAN",
+      "source": "github/spec-kit",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 2,
+      "department": "PLAN",
+      "source": "agentsmd/agent…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 3,
+      "department": "PLAN",
+      "source": "bmad-code-org/…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 4,
+      "department": "PLAN",
+      "source": "eyaltoledano/c…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 5,
+      "department": "PLAN",
+      "source": "gastownhall/be…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 6,
+      "department": "WORKERS",
+      "source": "openai/codex",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 7,
+      "department": "WORKERS",
+      "source": "OpenHands/Open…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 8,
+      "department": "WORKERS",
+      "source": "Aider-AI/aider",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 9,
+      "department": "WORKERS",
+      "source": "openai/openai-…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 10,
+      "department": "WORKERS",
+      "source": "wshobson/agents",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 11,
+      "department": "ASSEMBLY LINE",
+      "source": "tmux/tmux",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 12,
+      "department": "ASSEMBLY LINE",
+      "source": "max-sixty/work…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 13,
+      "department": "ASSEMBLY LINE",
+      "source": "BloopAI/vibe-k…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 14,
+      "department": "ASSEMBLY LINE",
+      "source": "openai/symphony",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 15,
+      "department": "ASSEMBLY LINE",
+      "source": "karpathy/autor…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 16,
+      "department": "MEMORY",
+      "source": "upstash/contex…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 17,
+      "department": "MEMORY",
+      "source": "oraios/serena",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 18,
+      "department": "MEMORY",
+      "source": "yamadashy/repo…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 19,
+      "department": "MEMORY",
+      "source": "mem0ai/mem0",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 20,
+      "department": "MEMORY",
+      "source": "tobi/qmd",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 21,
+      "department": "TOOLS",
+      "source": "modelcontextpr…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 22,
+      "department": "TOOLS",
+      "source": "github/github-…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 23,
+      "department": "TOOLS",
+      "source": "idosal/git-mcp",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 24,
+      "department": "TOOLS",
+      "source": "punkpeye/aweso…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 25,
+      "department": "TOOLS",
+      "source": "obra/superpowe…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 26,
+      "department": "RESEARCH",
+      "source": "firecrawl/fire…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 27,
+      "department": "RESEARCH",
+      "source": "unclecode/craw…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 28,
+      "department": "RESEARCH",
+      "source": "browser-use/br…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 29,
+      "department": "RESEARCH",
+      "source": "microsoft/mark…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 30,
+      "department": "RESEARCH",
+      "source": "ChromeDevTools…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 31,
+      "department": "DESIGN",
+      "source": "shadcn-ui/ui",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 32,
+      "department": "DESIGN",
+      "source": "tailwindlabs/t…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 33,
+      "department": "DESIGN",
+      "source": "excalidraw/exc…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 34,
+      "department": "DESIGN",
+      "source": "lucide-icons/l…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 35,
+      "department": "DESIGN",
+      "source": "zanwei/design-…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 36,
+      "department": "QUALITY CONTROL",
+      "source": "microsoft/play…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 37,
+      "department": "QUALITY CONTROL",
+      "source": "vitest-dev/vit…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 38,
+      "department": "QUALITY CONTROL",
+      "source": "qodo-ai/pr-age…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 39,
+      "department": "QUALITY CONTROL",
+      "source": "astral-sh/ruff",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 40,
+      "department": "QUALITY CONTROL",
+      "source": "karpathy/llm-c…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 41,
+      "department": "SECURITY",
+      "source": "semgrep/semgrep",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 42,
+      "department": "SECURITY",
+      "source": "gitleaks/gitle…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 43,
+      "department": "SECURITY",
+      "source": "promptfoo/prom…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 44,
+      "department": "SECURITY",
+      "source": "e2b-dev/E2B",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 45,
+      "department": "SECURITY",
+      "source": "openai/openai-…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 46,
+      "department": "SHIPPING",
+      "source": "cli/cli",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 47,
+      "department": "SHIPPING",
+      "source": "openai/codex-a…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 48,
+      "department": "SHIPPING",
+      "source": "coollabsio/coo…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 49,
+      "department": "SHIPPING",
+      "source": "supabase/supab…",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": 50,
+      "department": "SHIPPING",
+      "source": "langfuse/langf…",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "release_gate": "Resolve truncated names, verify licenses and commits, isolate execution, test, publish receipts. No paid services or autonomous spending."
+}
