@@ -1,0 +1,84 @@
+{
+  "experiment": "SCIENCE-SI-002",
+  "timestamp": "2027-01-01T05:17:26.628Z",
+  "environment": "EXPERIMENT",
+  "source": {
+    "commit": "d511fd6c3bd878a401b265f33bf3847d2637956c",
+    "path": "q3w/receipts/F50-M002-001.json",
+    "method": "GitHub decoded text re-encoded UTF-8; Cloudflare Web Crypto",
+    "sha256": "6d71ce9c0d08918546253aa107db50521c3596d1986df6ff2546e2daf92a2fe9",
+    "bytes": 24669
+  },
+  "harness_commit": "68d15c93717ccda854474ec9f40a2e9927c610aa",
+  "checks": {
+    "source_hash": true,
+    "byte_count": true,
+    "receipt": true,
+    "schema_name_version": true,
+    "claim_set": true,
+    "counts": true,
+    "boundaries": true,
+    "negative_control": true
+  },
+  "http": [
+    {
+      "url": "https://fortress50-honest-json.jaywisdom44.workers.dev/fortress50",
+      "status": null,
+      "connector_status": 403,
+      "request_sent": false,
+      "headers": {
+        "x-cloudflare-mcp-error-kind": "policy_refused",
+        "x-cloudflare-mcp-not-sent": "1",
+        "content-type": "application/json"
+      },
+      "error": "Connector restricted to Cloudflare API",
+      "response_sha256": null
+    },
+    {
+      "url": "https://fortress50-honest-json.jaywisdom44.workers.dev/api/fortress50",
+      "status": null,
+      "connector_status": 403,
+      "request_sent": false,
+      "headers": {
+        "x-cloudflare-mcp-error-kind": "policy_refused",
+        "x-cloudflare-mcp-not-sent": "1",
+        "content-type": "application/json"
+      },
+      "error": "Connector restricted to Cloudflare API",
+      "response_sha256": null
+    },
+    {
+      "url": "https://fortress50-honest-json.jaywisdom44.workers.dev/api/fortress50/receipts",
+      "status": null,
+      "connector_status": 403,
+      "request_sent": false,
+      "headers": {
+        "x-cloudflare-mcp-error-kind": "policy_refused",
+        "x-cloudflare-mcp-not-sent": "1",
+        "content-type": "application/json"
+      },
+      "error": "Connector restricted to Cloudflare API",
+      "response_sha256": null
+    },
+    {
+      "url": "https://jsonwisdom.com/",
+      "status": null,
+      "connector_status": 403,
+      "request_sent": false,
+      "headers": {
+        "x-cloudflare-mcp-error-kind": "policy_refused",
+        "x-cloudflare-mcp-not-sent": "1",
+        "content-type": "application/json"
+      },
+      "error": "Connector restricted to Cloudflare API",
+      "response_sha256": null
+    }
+  ],
+  "visible_html_parity": "UNTESTED",
+  "wolfram": "UNAVAILABLE_PREVIOUS_ATTEMPT",
+  "jmath": "LOCAL_ARITHMETIC_ONLY",
+  "disposition": "HOLD",
+  "authority": false,
+  "execution_engine": "OFF",
+  "production": "HOLD"
+}
