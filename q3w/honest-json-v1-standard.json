@@ -1,0 +1,17 @@
+{
+  "schema": "jsonwisdom.honest-json",
+  "version": "1.0.0",
+  "approval": "Human approved founding standard",
+  "canonical": "GitHub",
+  "mirror": "Google Drive",
+  "hash_rule": "SHA-256 exact UTF-8 payload bytes; detached manifest with byte count",
+  "rules": [
+    "Unknown is null",
+    "Immutable receipts supersede prior receipts",
+    "Per-claim evidence and method",
+    "Simulation isolated from canonical state",
+    "Human authorization separate",
+    "HTML and JSON share receipt and hash",
+    "Read-only; no paid services or execution engine activation"
+  ]
+}
